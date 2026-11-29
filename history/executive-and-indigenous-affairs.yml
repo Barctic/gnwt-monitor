@@ -1,7 +1,7 @@
 url: https://www.eia.gov.nt.ca
-status: down
-code: 504
-responseTime: 186
-lastUpdated: 2026-11-29T10:50:40.456Z
+status: up
+code: 200
+responseTime: 1260
+lastUpdated: 2026-11-29T18:55:25.515Z
 startTime: 2021-10-18T07:06:48.000Z
 generator: Upptime <https://github.com/upptime/upptime>
