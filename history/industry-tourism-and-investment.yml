@@ -1,7 +1,7 @@
 url: https://www.iti.gov.nt.ca
-status: up
-code: 200
-responseTime: 1460
-lastUpdated: 2026-11-28T04:38:57.473Z
+status: down
+code: 504
+responseTime: 295
+lastUpdated: 2026-11-29T03:36:55.896Z
 startTime: 2021-10-18T07:06:52.000Z
 generator: Upptime <https://github.com/upptime/upptime>
