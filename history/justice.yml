@@ -1,7 +1,7 @@
 url: https://www.justice.gov.nt.ca
-status: up
-code: 200
-responseTime: 547
-lastUpdated: 2026-12-08T08:04:29.413Z
+status: down
+code: 504
+responseTime: 297
+lastUpdated: 2026-12-08T20:48:32.671Z
 startTime: 2021-10-18T07:06:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
