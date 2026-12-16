@@ -297,7 +297,7 @@
     "timeDay": 1235,
     "timeWeek": 1009,
     "timeMonth": 1131,
-    "timeYear": 2182,
+    "timeYear": 2184,
     "dailyMinutesDown": {
       "2025-12-18": 46,
       "2025-12-17": 4,
@@ -838,9 +838,9 @@
     "slug": "lands",
     "status": "down",
     "uptime": "89.79%",
-    "uptimeDay": "88.60%",
-    "uptimeWeek": "72.62%",
-    "uptimeMonth": "80.42%",
+    "uptimeDay": "87.71%",
+    "uptimeWeek": "72.50%",
+    "uptimeMonth": "80.39%",
     "uptimeYear": "47.29%",
     "time": 2730,
     "timeDay": 1380,
@@ -1101,7 +1101,7 @@
       "2026-12-13": 642,
       "2026-12-12": 702,
       "2026-12-14": 948,
-      "2026-12-16": 164
+      "2026-12-16": 177
     }
   },
   {
@@ -1111,9 +1111,9 @@
     "slug": "legislative-assembly",
     "status": "up",
     "uptime": "87.58%",
-    "uptimeDay": "3.53%",
-    "uptimeWeek": "23.03%",
-    "uptimeMonth": "14.77%",
+    "uptimeDay": "4.41%",
+    "uptimeWeek": "23.16%",
+    "uptimeMonth": "14.80%",
     "uptimeYear": "36.41%",
     "time": 884,
     "timeDay": 210,
@@ -1387,9 +1387,9 @@
     "slug": "municipal-and-community-affairs",
     "status": "down",
     "uptime": "99.45%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "87.36%",
-    "uptimeMonth": "89.74%",
+    "uptimeDay": "98.99%",
+    "uptimeWeek": "87.24%",
+    "uptimeMonth": "89.71%",
     "uptimeYear": "97.18%",
     "time": 2274,
     "timeDay": 717,
@@ -1475,7 +1475,7 @@
       "2026-12-13": 36,
       "2026-12-12": 700,
       "2026-12-14": 354,
-      "2026-12-16": 2
+      "2026-12-16": 15
     }
   },
   {
@@ -1484,7 +1484,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.auroracollege.nt.ca.ico",
     "slug": "aurora-college",
     "status": "down",
-    "uptime": "96.71%",
+    "uptime": "96.70%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -1535,7 +1535,7 @@
       "2026-10-10": 203,
       "2026-10-11": 218,
       "2026-10-18": 139,
-      "2026-12-16": 615,
+      "2026-12-16": 628,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -2121,7 +2121,7 @@
       "2026-08-08": 1425,
       "2026-08-07": 1440,
       "2026-08-06": 1440,
-      "2026-12-16": 615,
+      "2026-12-16": 628,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
