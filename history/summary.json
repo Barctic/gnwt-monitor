@@ -92,10 +92,10 @@
     "slug": "education-culture-and-employment",
     "status": "down",
     "uptime": "99.63%",
-    "uptimeDay": "98.36%",
-    "uptimeWeek": "87.42%",
-    "uptimeMonth": "94.73%",
-    "uptimeYear": "98.08%",
+    "uptimeDay": "94.74%",
+    "uptimeWeek": "86.90%",
+    "uptimeMonth": "94.61%",
+    "uptimeYear": "98.07%",
     "time": 2502,
     "timeDay": 904,
     "timeWeek": 1215,
@@ -184,7 +184,7 @@
       "2026-11-22": 851,
       "2026-12-12": 522,
       "2026-12-11": 722,
-      "2026-12-18": 24
+      "2026-12-18": 76
     }
   },
   {
@@ -292,10 +292,10 @@
     "slug": "executive-and-indigenous-affairs",
     "status": "down",
     "uptime": "99.61%",
-    "uptimeDay": "98.36%",
-    "uptimeWeek": "89.66%",
-    "uptimeMonth": "90.20%",
-    "uptimeYear": "98.03%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "89.14%",
+    "uptimeMonth": "90.09%",
+    "uptimeYear": "98.02%",
     "time": 2040,
     "timeDay": 549,
     "timeWeek": 886,
@@ -376,7 +376,7 @@
       "2026-12-01": 738,
       "2026-12-05": 31,
       "2026-12-14": 1019,
-      "2026-12-18": 24
+      "2026-12-18": 76
     }
   },
   {
@@ -386,10 +386,10 @@
     "slug": "finance",
     "status": "down",
     "uptime": "99.33%",
-    "uptimeDay": "98.37%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "91.88%",
-    "uptimeYear": "96.54%",
+    "uptimeDay": "94.75%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "91.76%",
+    "uptimeYear": "96.53%",
     "time": 2412,
     "timeDay": 1252,
     "timeWeek": 1507,
@@ -481,7 +481,7 @@
       "2026-12-02": 566,
       "2026-12-01": 738,
       "2026-12-07": 816,
-      "2026-12-18": 23
+      "2026-12-18": 76
     }
   },
   {
@@ -491,10 +491,10 @@
     "slug": "health-and-social-services",
     "status": "down",
     "uptime": "99.22%",
-    "uptimeDay": "85.27%",
-    "uptimeWeek": "81.97%",
-    "uptimeMonth": "87.88%",
-    "uptimeYear": "95.98%",
+    "uptimeDay": "81.66%",
+    "uptimeWeek": "81.45%",
+    "uptimeMonth": "87.76%",
+    "uptimeYear": "95.97%",
     "time": 2165,
     "timeDay": 633,
     "timeWeek": 965,
@@ -590,7 +590,7 @@
       "2026-12-11": 721,
       "2026-12-17": 211,
       "2026-12-16": 341,
-      "2026-12-18": 23
+      "2026-12-18": 75
     }
   },
   {
@@ -693,11 +693,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.inf.gov.nt.ca.ico",
     "slug": "infrastructure",
     "status": "down",
-    "uptime": "99.05%",
-    "uptimeDay": "98.39%",
-    "uptimeWeek": "99.77%",
-    "uptimeMonth": "97.35%",
-    "uptimeYear": "98.40%",
+    "uptime": "99.04%",
+    "uptimeDay": "94.78%",
+    "uptimeWeek": "99.25%",
+    "uptimeMonth": "97.23%",
+    "uptimeYear": "98.39%",
     "time": 2199,
     "timeDay": 556,
     "timeWeek": 1079,
@@ -778,7 +778,7 @@
       "2026-11-22": 849,
       "2026-11-29": 70,
       "2026-12-05": 30,
-      "2026-12-18": 23
+      "2026-12-18": 75
     }
   },
   {
@@ -788,10 +788,10 @@
     "slug": "justice",
     "status": "down",
     "uptime": "98.51%",
-    "uptimeDay": "98.41%",
-    "uptimeWeek": "86.59%",
-    "uptimeMonth": "86.20%",
-    "uptimeYear": "98.47%",
+    "uptimeDay": "94.79%",
+    "uptimeWeek": "86.07%",
+    "uptimeMonth": "86.08%",
+    "uptimeYear": "98.46%",
     "time": 849,
     "timeDay": 931,
     "timeWeek": 568,
@@ -836,7 +836,7 @@
       "2026-12-14": 664,
       "2026-12-17": 22,
       "2026-12-16": 339,
-      "2026-12-18": 23
+      "2026-12-18": 75
     }
   },
   {
@@ -846,10 +846,10 @@
     "slug": "lands",
     "status": "down",
     "uptime": "89.77%",
-    "uptimeDay": "99.76%",
-    "uptimeWeek": "64.17%",
-    "uptimeMonth": "78.48%",
-    "uptimeYear": "47.13%",
+    "uptimeDay": "96.14%",
+    "uptimeWeek": "63.65%",
+    "uptimeMonth": "78.36%",
+    "uptimeYear": "47.12%",
     "time": 2720,
     "timeDay": 2024,
     "timeWeek": 3507,
@@ -1110,7 +1110,7 @@
       "2026-12-14": 948,
       "2026-12-17": 23,
       "2026-12-16": 989,
-      "2026-12-18": 3
+      "2026-12-18": 56
     }
   },
   {
@@ -1122,8 +1122,8 @@
     "uptime": "87.54%",
     "uptimeDay": "34.29%",
     "uptimeWeek": "24.23%",
-    "uptimeMonth": "16.17%",
-    "uptimeYear": "36.15%",
+    "uptimeMonth": "16.05%",
+    "uptimeYear": "36.14%",
     "time": 883,
     "timeDay": 517,
     "timeWeek": 382,
@@ -1388,7 +1388,7 @@
       "2026-12-14": 1156,
       "2026-12-16": 950,
       "2026-12-17": 946,
-      "2026-12-18": 126
+      "2026-12-18": 178
     }
   },
   {
@@ -1398,10 +1398,10 @@
     "slug": "municipal-and-community-affairs",
     "status": "down",
     "uptime": "99.43%",
-    "uptimeDay": "98.43%",
-    "uptimeWeek": "84.10%",
-    "uptimeMonth": "88.58%",
-    "uptimeYear": "97.09%",
+    "uptimeDay": "94.82%",
+    "uptimeWeek": "83.58%",
+    "uptimeMonth": "88.46%",
+    "uptimeYear": "97.08%",
     "time": 2291,
     "timeDay": 5370,
     "timeWeek": 3226,
@@ -1486,7 +1486,7 @@
       "2026-12-12": 700,
       "2026-12-14": 354,
       "2026-12-16": 490,
-      "2026-12-18": 23
+      "2026-12-18": 75
     }
   },
   {
@@ -1499,7 +1499,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "82.80%",
+    "uptimeYear": "82.79%",
     "time": 3129,
     "timeDay": 0,
     "timeWeek": 0,
@@ -1546,7 +1546,7 @@
       "2026-10-10": 203,
       "2026-10-11": 218,
       "2026-10-18": 139,
-      "2026-12-18": 126,
+      "2026-12-18": 178,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
@@ -1631,10 +1631,10 @@
     "slug": "health-and-social-services-authority",
     "status": "down",
     "uptime": "99.66%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "89.08%",
-    "uptimeMonth": "92.40%",
-    "uptimeYear": "98.35%",
+    "uptimeDay": "96.29%",
+    "uptimeWeek": "88.56%",
+    "uptimeMonth": "92.28%",
+    "uptimeYear": "98.34%",
     "time": 2191,
     "timeDay": 772,
     "timeWeek": 997,
@@ -1706,7 +1706,7 @@
       "2026-12-12": 523,
       "2026-12-11": 415,
       "2026-12-16": 162,
-      "2026-12-18": 1
+      "2026-12-18": 53
     }
   },
   {
@@ -2132,7 +2132,7 @@
       "2026-08-08": 1425,
       "2026-08-07": 1440,
       "2026-08-06": 1440,
-      "2026-12-18": 126,
+      "2026-12-18": 178,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
