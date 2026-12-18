@@ -1,7 +1,7 @@
 url: https://www.inf.gov.nt.ca
-status: up
-code: 200
-responseTime: 479
-lastUpdated: 2026-12-17T03:11:44.922Z
+status: down
+code: 502
+responseTime: 603
+lastUpdated: 2026-12-18T01:42:10.060Z
 startTime: 2021-10-18T07:06:54.000Z
 generator: Upptime <https://github.com/upptime/upptime>
