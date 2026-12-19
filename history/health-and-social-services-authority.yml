@@ -1,7 +1,7 @@
 url: https://www.nthssa.ca
-status: up
-code: 200
-responseTime: 1449
-lastUpdated: 2026-12-19T01:59:20.103Z
+status: down
+code: 504
+responseTime: 256
+lastUpdated: 2026-12-19T17:34:54.012Z
 startTime: 2021-10-18T07:07:04.000Z
 generator: Upptime <https://github.com/upptime/upptime>
