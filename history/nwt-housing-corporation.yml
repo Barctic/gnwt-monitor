@@ -1,7 +1,7 @@
 url: https://www.nwthc.gov.nt.ca
-status: up
-code: 200
-responseTime: 544
-lastUpdated: 2026-12-20T01:49:40.488Z
+status: down
+code: 503
+responseTime: 14346
+lastUpdated: 2026-12-20T02:10:59.821Z
 startTime: 2021-10-18T07:07:07.000Z
 generator: Upptime <https://github.com/upptime/upptime>
