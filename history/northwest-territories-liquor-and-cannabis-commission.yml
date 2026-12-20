@@ -1,7 +1,7 @@
 url: https://www.ntlcc.ca
-status: up
-code: 200
-responseTime: 635
-lastUpdated: 2026-12-20T01:49:41.155Z
+status: down
+code: 504
+responseTime: 308
+lastUpdated: 2026-12-20T14:33:40.665Z
 startTime: 2021-10-18T07:07:08.000Z
 generator: Upptime <https://github.com/upptime/upptime>
