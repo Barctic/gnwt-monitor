@@ -1,7 +1,7 @@
 url: https://www.hss.gov.nt.ca
-status: up
-code: 200
-responseTime: 427
-lastUpdated: 2026-12-23T03:11:44.272Z
+status: down
+code: 503
+responseTime: 14330
+lastUpdated: 2026-12-23T17:33:33.052Z
 startTime: 2021-10-18T07:06:51.000Z
 generator: Upptime <https://github.com/upptime/upptime>
