@@ -1,7 +1,7 @@
 url: https://www.maca.gov.nt.ca
-status: up
-code: 200
-responseTime: 351
-lastUpdated: 2026-12-26T02:53:51.574Z
+status: down
+code: 504
+responseTime: 139
+lastUpdated: 2026-12-27T01:57:13.055Z
 startTime: 2021-10-18T07:06:59.000Z
 generator: Upptime <https://github.com/upptime/upptime>
