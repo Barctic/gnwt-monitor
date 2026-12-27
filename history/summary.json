@@ -14,7 +14,7 @@
     "timeDay": 613,
     "timeWeek": 527,
     "timeMonth": 422,
-    "timeYear": 889,
+    "timeYear": 890,
     "dailyMinutesDown": {
       "2025-12-29": 25,
       "2026-01-10": 39,
@@ -93,17 +93,17 @@
     "url": "https://www.ece.gov.nt.ca",
     "icon": "https://icons.duckduckgo.com/ip3/www.ece.gov.nt.ca.ico",
     "slug": "education-culture-and-employment",
-    "status": "down",
-    "uptime": "99.59%",
-    "uptimeDay": "99.69%",
-    "uptimeWeek": "90.04%",
-    "uptimeMonth": "94.11%",
-    "uptimeYear": "97.86%",
-    "time": 2385,
-    "timeDay": 439,
-    "timeWeek": 487,
-    "timeMonth": 1090,
-    "timeYear": 2498,
+    "status": "up",
+    "uptime": "99.58%",
+    "uptimeDay": "85.34%",
+    "uptimeWeek": "87.99%",
+    "uptimeMonth": "93.63%",
+    "uptimeYear": "97.82%",
+    "time": 2382,
+    "timeDay": 453,
+    "timeWeek": 486,
+    "timeMonth": 1074,
+    "timeYear": 2497,
     "dailyMinutesDown": {
       "2025-12-29": 75,
       "2026-01-09": 177,
@@ -188,7 +188,7 @@
       "2026-12-22": 456,
       "2026-12-24": 152,
       "2026-12-23": 391,
-      "2026-12-27": 4
+      "2026-12-27": 211
     }
   },
   {
@@ -206,7 +206,7 @@
     "timeDay": 1283,
     "timeWeek": 1113,
     "timeMonth": 1173,
-    "timeYear": 2594,
+    "timeYear": 2596,
     "dailyMinutesDown": {
       "2026-02-02": 57,
       "2026-02-03": 35,
@@ -305,7 +305,7 @@
     "timeDay": 634,
     "timeWeek": 505,
     "timeMonth": 830,
-    "timeYear": 2166,
+    "timeYear": 2168,
     "dailyMinutesDown": {
       "2025-12-29": 22,
       "2026-01-09": 137,
@@ -400,7 +400,7 @@
     "timeDay": 619,
     "timeWeek": 516,
     "timeMonth": 1134,
-    "timeYear": 2570,
+    "timeYear": 2572,
     "dailyMinutesDown": {
       "2026-01-05": 29,
       "2026-01-09": 113,
@@ -506,7 +506,7 @@
     "timeDay": 571,
     "timeWeek": 1618,
     "timeMonth": 1495,
-    "timeYear": 2295,
+    "timeYear": 2299,
     "dailyMinutesDown": {
       "2026-01-03": 28,
       "2026-01-09": 85,
@@ -606,17 +606,17 @@
     "url": "https://www.iti.gov.nt.ca",
     "icon": "https://icons.duckduckgo.com/ip3/www.iti.gov.nt.ca.ico",
     "slug": "industry-tourism-and-investment",
-    "status": "up",
+    "status": "down",
     "uptime": "99.67%",
-    "uptimeDay": "97.82%",
-    "uptimeWeek": "94.71%",
+    "uptimeDay": "97.70%",
+    "uptimeWeek": "94.69%",
     "uptimeMonth": "94.42%",
     "uptimeYear": "98.31%",
-    "time": 2032,
-    "timeDay": 734,
-    "timeWeek": 959,
-    "timeMonth": 1394,
-    "timeYear": 2144,
+    "time": 2031,
+    "timeDay": 598,
+    "timeWeek": 910,
+    "timeMonth": 1369,
+    "timeYear": 2142,
     "dailyMinutesDown": {
       "2025-12-29": 16,
       "2026-01-09": 87,
@@ -695,7 +695,7 @@
       "2026-12-23": 110,
       "2026-12-26": 57,
       "2026-12-25": 182,
-      "2026-12-27": 31
+      "2026-12-27": 33
     }
   },
   {
@@ -713,7 +713,7 @@
     "timeDay": 565,
     "timeWeek": 505,
     "timeMonth": 1251,
-    "timeYear": 2265,
+    "timeYear": 2267,
     "dailyMinutesDown": {
       "2026-01-09": 83,
       "2026-01-10": 39,
@@ -808,7 +808,7 @@
     "timeDay": 580,
     "timeWeek": 491,
     "timeMonth": 509,
-    "timeYear": 854,
+    "timeYear": 855,
     "dailyMinutesDown": {
       "2026-01-23": 16,
       "2026-02-10": 30,
@@ -869,7 +869,7 @@
     "timeDay": 5547,
     "timeWeek": 2695,
     "timeMonth": 2323,
-    "timeYear": 2770,
+    "timeYear": 2772,
     "dailyMinutesDown": {
       "2025-12-29": 31,
       "2025-12-30": 15,
@@ -1133,16 +1133,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.ntlegislativeassembly.ca.ico",
     "slug": "legislative-assembly",
     "status": "down",
-    "uptime": "87.27%",
+    "uptime": "87.26%",
     "uptimeDay": "21.48%",
     "uptimeWeek": "31.96%",
     "uptimeMonth": "20.22%",
-    "uptimeYear": "34.17%",
+    "uptimeYear": "34.13%",
     "time": 863,
     "timeDay": 242,
     "timeWeek": 233,
     "timeMonth": 315,
-    "timeYear": 959,
+    "timeYear": 960,
     "dailyMinutesDown": {
       "2026-01-14": 18,
       "2026-01-21": 686,
@@ -1410,7 +1410,7 @@
       "2026-12-24": 625,
       "2026-12-25": 609,
       "2026-12-26": 1190,
-      "2026-12-27": 890
+      "2026-12-27": 1098
     }
   },
   {
@@ -1428,7 +1428,7 @@
     "timeDay": 378,
     "timeWeek": 461,
     "timeMonth": 2566,
-    "timeYear": 2427,
+    "timeYear": 2430,
     "dailyMinutesDown": {
       "2025-12-29": 53,
       "2025-12-31": 17,
@@ -1523,12 +1523,12 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "80.13%",
+    "uptimeYear": "80.09%",
     "time": 3139,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 3411,
+    "timeYear": 3412,
     "dailyMinutesDown": {
       "2026-01-02": 232,
       "2026-01-01": 187,
@@ -1570,7 +1570,7 @@
       "2026-10-10": 203,
       "2026-10-11": 218,
       "2026-10-18": 139,
-      "2026-12-27": 1199,
+      "2026-12-27": 1407,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -1654,7 +1654,7 @@
     "timeDay": 407,
     "timeWeek": 580,
     "timeMonth": 576,
-    "timeYear": 1242,
+    "timeYear": 1244,
     "dailyMinutesDown": {}
   },
   {
@@ -1672,7 +1672,7 @@
     "timeDay": 824,
     "timeWeek": 1003,
     "timeMonth": 1049,
-    "timeYear": 2380,
+    "timeYear": 2383,
     "dailyMinutesDown": {
       "2025-12-28": 44,
       "2025-12-29": 59,
@@ -1800,7 +1800,7 @@
     "timeDay": 504,
     "timeWeek": 1640,
     "timeMonth": 1690,
-    "timeYear": 2448,
+    "timeYear": 2451,
     "dailyMinutesDown": {
       "2025-12-29": 69,
       "2026-01-08": 17,
@@ -1897,7 +1897,7 @@
     "timeDay": 628,
     "timeWeek": 2137,
     "timeMonth": 932,
-    "timeYear": 1349,
+    "timeYear": 1350,
     "dailyMinutesDown": {}
   },
   {
@@ -1924,7 +1924,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/tlicho.ca.ico",
     "slug": "tlicho-community-services-agency",
     "status": "down",
-    "uptime": "73.05%",
+    "uptime": "73.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -2159,7 +2159,7 @@
       "2026-08-08": 1425,
       "2026-08-07": 1440,
       "2026-08-06": 1440,
-      "2026-12-27": 1199,
+      "2026-12-27": 1407,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
