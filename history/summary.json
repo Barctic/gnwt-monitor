@@ -298,7 +298,7 @@
     "status": "up",
     "uptime": "99.56%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "91.88%",
+    "uptimeWeek": "92.09%",
     "uptimeMonth": "89.94%",
     "uptimeYear": "97.77%",
     "time": 2026,
@@ -707,7 +707,7 @@
     "status": "up",
     "uptime": "99.63%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "89.02%",
+    "uptimeWeek": "89.23%",
     "uptimeMonth": "96.37%",
     "uptimeYear": "98.24%",
     "time": 2117,
@@ -799,17 +799,17 @@
     "url": "https://www.justice.gov.nt.ca",
     "icon": "https://icons.duckduckgo.com/ip3/www.justice.gov.nt.ca.ico",
     "slug": "justice",
-    "status": "up",
+    "status": "down",
     "uptime": "98.48%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "91.55%",
-    "uptimeMonth": "89.59%",
+    "uptimeDay": "99.77%",
+    "uptimeWeek": "91.51%",
+    "uptimeMonth": "89.58%",
     "uptimeYear": "98.25%",
-    "time": 843,
-    "timeDay": 371,
-    "timeWeek": 483,
-    "timeMonth": 506,
-    "timeYear": 854,
+    "time": 842,
+    "timeDay": 322,
+    "timeWeek": 467,
+    "timeMonth": 501,
+    "timeYear": 852,
     "dailyMinutesDown": {
       "2026-01-23": 16,
       "2026-02-10": 30,
@@ -852,7 +852,8 @@
       "2026-12-18": 333,
       "2026-12-24": 153,
       "2026-12-23": 386,
-      "2026-12-25": 314
+      "2026-12-25": 314,
+      "2026-12-28": 3
     }
   },
   {
@@ -862,7 +863,7 @@
     "slug": "lands",
     "status": "up",
     "uptime": "89.75%",
-    "uptimeDay": "78.51%",
+    "uptimeDay": "79.99%",
     "uptimeWeek": "92.22%",
     "uptimeMonth": "77.15%",
     "uptimeYear": "46.87%",
@@ -1412,7 +1413,7 @@
       "2026-12-25": 609,
       "2026-12-26": 1190,
       "2026-12-27": 1131,
-      "2026-12-28": 169
+      "2026-12-28": 190
     }
   },
   {
@@ -1572,7 +1573,7 @@
       "2026-10-10": 203,
       "2026-10-11": 218,
       "2026-10-18": 139,
-      "2026-12-28": 169,
+      "2026-12-28": 191,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -1667,7 +1668,7 @@
     "slug": "health-and-social-services-authority",
     "status": "up",
     "uptime": "99.60%",
-    "uptimeDay": "78.48%",
+    "uptimeDay": "79.96%",
     "uptimeWeek": "87.38%",
     "uptimeMonth": "90.19%",
     "uptimeYear": "98.02%",
@@ -1794,9 +1795,9 @@
     "slug": "nwt-housing-corporation",
     "status": "down",
     "uptime": "99.60%",
-    "uptimeDay": "99.82%",
-    "uptimeWeek": "91.25%",
-    "uptimeMonth": "90.85%",
+    "uptimeDay": "98.35%",
+    "uptimeWeek": "91.04%",
+    "uptimeMonth": "90.81%",
     "uptimeYear": "97.92%",
     "time": 2213,
     "timeDay": 286,
@@ -1882,7 +1883,7 @@
       "2026-12-23": 384,
       "2026-12-25": 310,
       "2026-12-27": 29,
-      "2026-12-28": 3
+      "2026-12-28": 24
     }
   },
   {
@@ -2161,7 +2162,7 @@
       "2026-08-08": 1425,
       "2026-08-07": 1440,
       "2026-08-06": 1440,
-      "2026-12-28": 170,
+      "2026-12-28": 191,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
