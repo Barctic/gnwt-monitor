@@ -1,7 +1,7 @@
 url: https://www.lands.gov.nt.ca
-status: up
-code: 200
-responseTime: 1975
-lastUpdated: 2026-12-28T02:44:44.056Z
+status: down
+code: 504
+responseTime: 317
+lastUpdated: 2026-12-29T04:01:06.222Z
 startTime: 2021-10-18T07:06:57.000Z
 generator: Upptime <https://github.com/upptime/upptime>
